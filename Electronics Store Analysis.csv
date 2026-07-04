@@ -1,0 +1,16 @@
+Day,Product,Category,Price,Quantity_Sold,Revenue
+1,iPhone,Phone,1000,8,8000
+2,Samsung Galaxy,Phone,900,9,8100
+3,MacBook,Laptop,1500,5,7500
+4,Dell Laptop,Laptop,1200,7,8400
+5,iPad,Tablet,700,10,7000
+6,AirPods,Accessories,200,25,5000
+7,iPhone,Phone,1000,10,10000
+8,Samsung Galaxy,Phone,900,11,9900
+9,MacBook,Laptop,1500,6,9000
+10,Dell Laptop,Laptop,1200,8,9600
+11,iPad,Tablet,700,12,8400
+12,AirPods,Accessories,200,28,5600
+13,iPhone,Phone,1000,12,12000
+14,Samsung Galaxy,Phone,900,10,9000
+15,MacBook,Laptop,1500,8,12000
